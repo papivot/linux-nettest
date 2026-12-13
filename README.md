@@ -15,7 +15,7 @@ Guide for version 1.10. To build the ISO, see [BUILDING.md](BUILDING.md).
 - [11. Troubleshooting](#11-troubleshooting)
 
 ---
-*DOWNLOAD the latest ISO from the Release page.
+* DOWNLOAD the latest ISO from the Release page.
 
 ## 1. Introduction
 
